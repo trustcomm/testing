@@ -23,7 +23,7 @@ cut from the repo's renders (`../trustcomm-launch`, `../films`, `../dots-reel`, 
 
 ## Before going live
 
-- [ ] Set `EMAIL` in `src/lib/site.ts`. It is currently a placeholder, `hello@baqur.in`.
+- [x] `EMAIL` in `src/lib/site.ts` is set to `hello@godevlevel.in`.
 - [ ] Read the project copy in `src/lib/site.ts` and correct anything that's wrong.
 - [ ] The portrait frames in `public/sequence/` come from the current baqur.in and were made with
       Google Veo. The footer credits this. Keep the credit if you keep the frames.

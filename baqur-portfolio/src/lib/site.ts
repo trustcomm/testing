@@ -1,7 +1,7 @@
 // Everything a visitor reads lives here. Edit copy in this file, not in components.
 
 /** Contact address used by every "Email" link on the site. */
-export const EMAIL = "hello@baqur.in"; // TODO(baqur): confirm this inbox exists before deploying.
+export const EMAIL = "hello@godevlevel.in";
 
 export const SITE = {
   name: "Mohammed Baqur",
